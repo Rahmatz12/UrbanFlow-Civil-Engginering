@@ -146,8 +146,8 @@ function initWhatsAppForm() {
         // Encode message for URL
         const encodedMessage = encodeURIComponent(waMessage);
         
-        // WhatsApp Business number - GANTI DENGAN NOMOR ANDA
-        const phoneNumber = '6281234567890';
+        // WhatsApp Business number - 
+        const phoneNumber = '6285738303210';
         
         // Open WhatsApp
         const waURL = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;

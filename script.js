@@ -136,7 +136,7 @@ function initWhatsAppForm() {
         const message = document.getElementById('waMessage').value.trim();
         
         // Build WhatsApp message
-        let waMessage = `*Halo ZeBeyond!* 👋\n\n`;
+        let waMessage = `*Halo UrbanFlow* 👋\n\n`;
         waMessage += `*Nama:* ${name}\n`;
         if (email) waMessage += `*Email:* ${email}\n`;
         if (company) waMessage += `*Perusahaan:* ${company}\n`;

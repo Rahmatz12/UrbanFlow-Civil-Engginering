@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanFlow - Civil Engineering</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <div class="logo-glow"></div>
+                    <span>Z</span>
+                </div>
+                <span class="logo-text">UrbanFlow</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#beranda" class="active">Beranda</a></li>
+                <li><a href="#fitur">Fitur</a></li>
+                <li><a href="#case-studies">Case Studies</a></li>
+                <li><a href="#workflow">Workflow</a></li>
+                <li><a href="#blog">Insight</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="https://wa.me/6285738303210?text=Halo%20ZeBeyond%2C%20saya%20tertarik%20untuk%20berkonsultasi" target="_blank" class="btn-whatsapp-nav">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>Hubungi Kami</span>
+                </a>
+                <button class="mobile-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="hero">
+        <div class="hero-bg">
+            <div class="grid-pattern"></div>
+            <div class="glow-orb orb-1"></div>
+            <div class="glow-orb orb-2"></div>
+            <div class="glow-orb orb-3"></div>
+            <div class="particles" id="particles"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-icon"><i class="fas fa-bolt"></i></span>
+                    <span>Platform Engineering Terdepan</span>
+                </div>
+                <h1 class="hero-title">
+                    Jasa Cek Risiko Genangan <span class="highlight">cepat dan akurat</span>
+                </h1>
+                <p class="hero-desc">
+                    Solusi berbasis teknologi untuk menganalisis, memetakan, dan memberikan rekomendasi penanganan genangan air secara akurat dan efisien.
+                </p>
+                <div class="hero-actions">
+                    <a href="#kontak" class="btn-primary">
+                        <span>Mulai Sekarang</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Klien</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">90%</span>
+                        <span class="stat-label">Akurasi</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">5x</span>
+                        <span class="stat-label">Lebih Cepat</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="laptop-mockup">
+                    <div class="laptop-frame">
+                        <div class="laptop-screen">
+                            <div class="screen-content">
+                                <div class="screen-header">
+                                    <div class="screen-dots">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+                                    <div class="screen-title">UrbanFlow Dashboard</div>
+                                </div>
+                                <div class="screen-body">
+                                    <div class="sidebar">
+                                        <div class="sidebar-item active"><i class="fas fa-chart-line"></i></div>
+                                        <div class="sidebar-item"><i class="fas fa-cog"></i></div>
+                                        <div class="sidebar-item"><i class="fas fa-database"></i></div>
+                                        <div class="sidebar-item"><i class="fas fa-layer-group"></i></div>
+                                    </div>
+                                    <div class="main-content">
+                                        <div class="content-row">
+                                            <div class="metric-card">
+                                                <div class="metric-label">Akurasi</div>
+                                                <div class="metric-value">90%</div>
+                                                <div class="metric-chart">
+                                                    <div class="chart-bar" style="height: 70%"></div>
+                                                    <div class="chart-bar" style="height: 85%"></div>
+                                                    <div class="chart-bar active" style="height: 94%"></div>
+                                                    <div class="chart-bar" style="height: 78%"></div>
+                                                </div>
+                                            </div>
+                                            <div class="metric-card">
+                                                <div class="metric-label">Resiko Genangan</div>
+                                                <div class="metric-value">12%</div>
+                                                <div class="metric-trend down"><i class="fas fa-arrow-down"></i></div>
+                                            </div>
+                                        </div>
+                                        <div class="content-row">
+                                            <div class="chart-area">
+                                                <div class="area-header">Grafik Flow Kenaikan Air</div>
+                                                <div class="area-visual">
+                                                    <svg viewBox="0 0 200 60" class="line-chart">
+                                                        <path d="M0,50 Q25,45 50,35 T100,25 T150,30 T200,15" stroke="#00d4aa" stroke-width="2" fill="none"/>
+                                                        <path d="M0,50 Q25,45 50,35 T100,25 T150,30 T200,15 L200,60 L0,60 Z" fill="url(#gradient)" opacity="0.3"/>
+                                                        <defs>
+                                                            <linearGradient id="gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                                                <stop offset="0%" style="stop-color:#00d4aa"/>
+                                                                <stop offset="100%" style="stop-color:transparent"/>
+                                                            </linearGradient>
+                                                        </defs>
+                                                    </svg>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="laptop-base">
+                            <div class="laptop-trackpad"></div>
+                        </div>
+                    </div>
+                    <div class="floating-card card-1">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Terpercaya</span>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i class="fas fa-leaf"></i>
+                        <span>Efektif</span>
+                    </div>
+                    <div class="floating-card card-3">
+                        <i class="fas fa-clock"></i>
+                        <span>Lebih cepat</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="fitur" class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Capabilities</span>
+                <h2 class="section-title">Kemampuan Jelas Untuk Kebutuhan Yang Cepat Dan Tepat</h2>
+                <p class="section-desc">Platform ini dirancang untuk membantu kalian yang membutuhkan jasa perhitungan banjir yang terpercaya.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-road"></i>
+                    </div>
+                    <h3>Analisis Genangan Jalan Tol</h3>
+                    <p>Mengidentifikasi titik rawan genangan untuk menjaga kelancaran lalu lintas..</p>
+                    <a href="#" class="feature-link">Pelajari <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card featured">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Analisis Kawasan Perumahan</h3>
+                    <p>Mengevaluasi sistem drainase guna mengurangi risiko banjir.</p>
+                    <a href="#" class="feature-link">Pelajari <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-arrow-up-from-water-pump"></i>
+                    </div>
+                    <h3>Analisis Saluran Drainase</h3>
+                    <p>Menilai kapasitas dan kinerja saluran drainase.</p>
+                    <a href="#" class="feature-link">Pelajari <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-building-user"></i>
+                    </div>
+                    <h3> Analisis Kawasan Instansi</h3>
+                    <p>Mendukung pengelolaan infrastruktur agar bebas genangan.</p>
+                    <a href="#" class="feature-link">Pelajari <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Data Aman</h3>
+                    <p>Menjamin keamanan dan kerahasiaan data analisis.</p>
+                    <a href="#" class="feature-link">Pelajari <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Hasil Perhitungan Transparan</h3>
+                    <p>Menyajikan hasil analisis secara jelas dan sistematis.</p>
+                    <a href="#" class="feature-link">Pelajari <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section id="case-studies" class="case-studies">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Case Studies</span>
+                <h2 class="section-title">Studi Kasus untuk Pengambilan Keputusan</h2>
+                <p class="section-desc">Alur pengambilan keputusan dan metode yang tepat untuk hasil yang optimal.</p>
+            </div>
+            <div class="case-grid">
+    <div class="case-card">
+        <div class="case-image">
+            <div class="case-placeholder">
+                <i class="fas fa-cloud-rain"></i>
+            </div>
+            <div class="case-tag">Pengumpulan Data</div>
+        </div>
+        <div class="case-content">
+            <h3>Data Primer & Sekunder</h3>
+            <p>Pengumpulan data curah hujan, peta topografi, serta kondisi eksisting sebagai dasar analisis genangan.</p>
+            <div class="case-metrics">
+                <div class="case-metric">
+                    <span class="cm-value">3</span>
+                    <span class="cm-label">Jenis Data</span>
+                </div>
+                <div class="case-metric">
+                    <span class="cm-value">100%</span>
+                    <span class="cm-label">Validasi</span>
+                </div>
+            </div>
+            <a href="#" class="case-link">Lihat Detail <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </div>
+
+    <div class="case-card featured">
+        <div class="case-image">
+            <div class="case-placeholder hybrid">
+                <i class="fas fa-map"></i>
+            </div>
+            <div class="case-tag">Analisis Spasial</div>
+        </div>
+        <div class="case-content">
+            <h3>Pemetaan Genangan (ArcGIS)</h3>
+            <p>Analisis spasial menggunakan ArcGIS untuk memetakan area genangan dan mengidentifikasi wilayah rawan banjir.</p>
+            <div class="case-metrics">
+                <div class="case-metric">
+                    <span class="cm-value">GIS</span>
+                    <span class="cm-label">Tools</span>
+                </div>
+                <div class="case-metric">
+                    <span class="cm-value">High</span>
+                    <span class="cm-label">Akurasi</span>
+                </div>
+            </div>
+            <a href="#" class="case-link">Lihat Detail <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </div>
+
+    <div class="case-card">
+        <div class="case-image">
+            <div class="case-placeholder battery">
+                <i class="fas fa-calculator"></i>
+            </div>
+            <div class="case-tag">Analisis Teknis</div>
+        </div>
+        <div class="case-content">
+            <h3>Perhitungan Hidrologi & Hidraulika</h3>
+            <p>Perhitungan teknis menggunakan Excel untuk analisis debit, kapasitas saluran, serta evaluasi penyebab genangan.</p>
+            <div class="case-metrics">
+                <div class="case-metric">
+                    <span class="cm-value">Excel</span>
+                    <span class="cm-label">Tools</span>
+                </div>
+                <div class="case-metric">
+                    <span class="cm-value">Efisien</span>
+                    <span class="cm-label">Analisis</span>
+                </div>
+            </div>
+            <a href="#" class="case-link">Lihat Detail <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </div>
+
+    <div class="case-card">
+        <div class="case-image">
+            <div class="case-placeholder">
+                <i class="fas fa-search"></i>
+            </div>
+            <div class="case-tag">Evaluasi</div>
+        </div>
+        <div class="case-content">
+            <h3>Identifikasi Penyebab Genangan</h3>
+            <p>Mengkaji hasil analisis untuk menentukan faktor utama penyebab genangan seperti kapasitas drainase dan curah hujan.</p>
+            <div class="case-metrics">
+                <div class="case-metric">
+                    <span class="cm-value">Analisis</span>
+                    <span class="cm-label">Mendalam</span>
+                </div>
+                <div class="case-metric">
+                    <span class="cm-value">Akurat</span>
+                    <span class="cm-label">Hasil</span>
+                </div>
+            </div>
+            <a href="#" class="case-link">Lihat Detail <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </div>
+
+    <div class="case-card">
+        <div class="case-image">
+            <div class="case-placeholder hybrid">
+                <i class="fas fa-lightbulb"></i>
+            </div>
+            <div class="case-tag">Rekomendasi</div>
+        </div>
+        <div class="case-content">
+            <h3>Solusi Teknis Berkelanjutan</h3>
+            <p>Penyusunan rekomendasi teknis yang aplikatif dan berkelanjutan untuk mengatasi permasalahan genangan.</p>
+            <div class="case-metrics">
+                <div class="case-metric">
+                    <span class="cm-value">Solutif</span>
+                    <span class="cm-label">Pendekatan</span>
+                </div>
+                <div class="case-metric">
+                    <span class="cm-value">Sustain</span>
+                    <span class="cm-label">Konsep</span>
+                </div>
+            </div>
+            <a href="#" class="case-link">Lihat Detail <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </div>
+</div>
+        </div>
+    </section>
+
+    <!-- Workflow Section -->
+    <section id="workflow" class="workflow">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Workflow</span>
+                <h2 class="section-title">End-to-End Engineering Workflow Visualization</h2>
+                <p class="section-desc">Setiap fase jelas terpeta, membantu pengguna memahami di mana platform cocok dalam proses pengembangan mereka.</p>
+            </div>
+            <div class="workflow-content">
+                <div class="workflow-tabs">
+                    <button class="tab-btn active" data-tab="design">
+                        <i class="fas fa-pencil-ruler"></i>
+                        <span>Plan</span>
+                    </button>
+                    <button class="tab-btn" data-tab="simulate">
+                        <i class="fas fa-microchip"></i>
+                        <span>Formulate</span>
+                    </button>
+                    <button class="tab-btn" data-tab="validate">
+                        <i class="fas fa-check-double"></i>
+                        <span>Test</span>
+                    </button>
+                    <button class="tab-btn" data-tab="deploy">
+                        <i class="fas fa-rocket"></i>
+                        <span>Deploy</span>
+                    </button>
+                </div>
+                <div class="workflow-display">
+                    <div class="tab-panel active" id="design">
+                        <div class="panel-image">
+                            <div class="workflow-mockup">
+                                <div class="wm-header">
+                                    <span>Design Interface</span>
+                                </div>
+                                <div class="wm-body">
+                                    <div class="wm-sidebar">
+                                        <div class="wm-tool active"><i class="fas fa-mouse-pointer"></i></div>
+                                        <div class="wm-tool"><i class="fas fa-shapes"></i></div>
+                                        <div class="wm-tool"><i class="fas fa-pen"></i></div>
+                                    </div>
+                                    <div class="wm-canvas">
+                                        <div class="canvas-grid"></div>
+                                        <div class="canvas-element" style="top: 30%; left: 20%; width: 40%; height: 30%;">
+                                            <div class="el-header">Data</div>
+                                            <div class="el-body">
+                                                <div class="el-stat">Data Hujanm</div>
+                                                <div class="el-stat">Data Genangan</div>
+                                            </div>
+                                        </div>
+                                        <div class="canvas-element secondary" style="top: 20%; left: 65%; width: 25%; height: 50%;">
+                                            <div class="el-header">Alat </div>
+                                            <div class="el-body">
+                                                <div class="el-stat">Total Station</div>
+                                                <div class="el-stat">Meteran</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="panel-info">
+                            <h3>Fase Plan</h3>
+                            <p>Tentukan kebutuhan sistem dan definisikan scope engineering sejak awal. Identifikasi komponen utama, constraint, dan target performa.</p>
+                            <ul class="panel-list">
+                                <li><i class="fas fa-check"></i> Requirement definition</li>
+                                <li><i class="fas fa-check"></i> System architecture planning</li>
+                                <li><i class="fas fa-check"></i> Use-case mapping</li>
+                                <li><i class="fas fa-check"></i> Kolaborasi tim awal</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="tab-panel" id="simulate">
+                        <div class="panel-image">
+                            <div class="workflow-mockup">
+                                <div class="wm-header">
+                                    <span>Formulate</span>
+                                </div>
+                                <div class="wm-body simulation">
+                                    <div class="sim-visual">
+                                        <div class="sim-ring"></div>
+                                        <div class="sim-ring"></div>
+                                        <div class="sim-center">
+                                            <span class="sim-status">Check</span>
+                                            <span class="sim-pct">87%</span>
+                                        </div>
+                                    </div>
+                                    <div class="sim-metrics">
+                                        <div class="sim-metric">
+                                            <span>Chance Fluid</span>
+                                            <strong>45%</strong>
+                                        </div>
+                                        <div class="sim-metric">
+                                            <span>Accuracy</span>
+                                            <strong>90%</strong>
+                                        </div>
+                                        <div class="sim-metric">
+                                            <span>Time</span>
+                                            <strong>04:32</strong>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="panel-info">
+                            <h3>Fase Formulate</h3>
+                            <p>Bangun model matematis dan representasi sistem untuk dianalisis. Definisikan parameter, relasi antar komponen, dan skenario operasional.</p>
+                            <ul class="panel-list">
+                                <li><i class="fas fa-check"></i> Modeling system behavior</li>
+                                <li><i class="fas fa-check"></i> Parameter definition</li>
+                                <li><i class="fas fa-check"></i> Scenario configuration</li>
+                                <li><i class="fas fa-check"></i> AI-assisted optimization</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="tab-panel" id="validate">
+                        <div class="panel-image">
+                            <div class="workflow-mockup">
+                                <div class="wm-header">
+                                    <span>Validation Report</span>
+                                </div>
+                                <div class="wm-body">
+                                    <div class="val-chart">
+                                        <div class="val-donut">
+                                            <svg viewBox="0 0 100 100">
+                                                <circle cx="50" cy="50" r="40" fill="none" stroke="#1a2332" stroke-width="8"/>
+                                                <circle cx="50" cy="50" r="40" fill="none" stroke="#00d4aa" stroke-width="8" 
+                                                        stroke-dasharray="251.2" stroke-dashoffset="12.56" stroke-linecap="round"
+                                                        transform="rotate(-90 50 50)"/>
+                                            </svg>
+                                            <div class="val-score">94%</div>
+                                        </div>
+                                        <div class="val-labels">
+                                            <div class="val-label pass"><i class="fas fa-check"></i> Fluid: PASS</div>
+                                            <div class="val-label pass"><i class="fas fa-check"></i> Structural: PASS</div>
+                                            <div class="val-label pass"><i class="fas fa-check"></i> Rain: PASS</div>
+                                            <div class="val-label warn"><i class="fas fa-exclamation"></i> Hidro: REVIEW</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="panel-info">
+                            <h3>Fase Test</h3>
+                            <p>Uji performa sistem berdasarkan model yang telah dibuat. Bandingkan hasil terhadap target dan identifikasi area perbaikan.</p>
+                            <ul class="panel-list">
+                                <li><i class="fas fa-check"></i> Multi-scenario testing</li>
+                                <li><i class="fas fa-check"></i> Performance benchmarking</li>
+                                <li><i class="fas fa-check"></i> Error & edge-case analysis</li>
+                                <li><i class="fas fa-check"></i> Automated reporting</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="tab-panel" id="deploy">
+                        <div class="panel-image">
+                            <div class="workflow-mockup">
+                                <div class="wm-header">
+                                    <span>Deployment Status</span>
+                                </div>
+                                <div class="wm-body">
+                                    <div class="deploy-timeline">
+                                        <div class="deploy-step completed">
+                                            <div class="step-dot"><i class="fas fa-check"></i></div>
+                                            <div class="step-info">
+                                                <span class="step-name">Structural Approved</span>
+                                                <span class="step-time">2 days ago</span>
+                                            </div>
+                                        </div>
+                                        <div class="deploy-step completed">
+                                            <div class="step-dot"><i class="fas fa-check"></i></div>
+                                            <div class="step-info">
+                                                <span class="step-name">Simulation Complete</span>
+                                                <span class="step-time">1 day ago</span>
+                                            </div>
+                                        </div>
+                                        <div class="deploy-step active">
+                                            <div class="step-dot"><div class="step-pulse"></div></div>
+                                            <div class="step-info">
+                                                <span class="step-name">project management</span>
+                                                <span class="step-time">In Progress</span>
+                                            </div>
+                                        </div>
+                                        <div class="deploy-step">
+                                            <div class="step-dot"></div>
+                                            <div class="step-info">
+                                                <span class="step-name">Field Testing</span>
+                                                <span class="step-time">Queued</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="panel-info">
+                            <h3>Fase Deploy</h3>
+                            <p>Implementasikan hasil pengembangan ke lingkungan produksi atau prototipe nyata. Pastikan integrasi berjalan lancar dengan sistem existing.</p>
+                            <ul class="panel-list">
+                                <li><i class="fas fa-check"></i> Production integration</li>
+                                <li><i class="fas fa-check"></i> System handoff</li>
+                                <li><i class="fas fa-check"></i> Monitoring & feedback loop</li>
+                                <li><i class="fas fa-check"></i> Continuous improvement</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Portfolio</span>
+            <h2 class="section-title">Project & Service Insights</h2>
+            <p class="section-desc">Data-driven analysis and solutions for flood risk and drainage systems.</p>
+        </div>
+        <div class="blog-grid">
+            <!-- MAIN CARD -->
+            <div class="blog-card main">
+                <div class="blog-image">
+                    <div class="blog-placeholder main-img">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <span class="blog-category">Flood Analysis</span>
+                </div>
+                <div class="blog-content">
+                    <div class="blog-meta">
+                        <span><i class="fas fa-calendar"></i> Apr 2026</span>
+                        <span><i class="fas fa-clock"></i> Case Study</span>
+                    </div>
+                    <h3>Flood Risk Analysis Using GIS & Hydrological Modeling</h3>
+                    <p>Comprehensive analysis of flood-prone areas using ArcGIS and hydrological calculations to identify risk zones and provide actionable solutions.</p>
+                    <a href="#" class="blog-link">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="blog-card">
+                <div class="blog-image">
+                    <div class="blog-placeholder">
+                        <i class="fas fa-road"></i>
+                    </div>
+                    <span class="blog-category">Infrastructure</span>
+                </div>
+                <div class="blog-content">
+                    <div class="blog-meta">
+                        <span><i class="fas fa-calendar"></i> Apr 2026</span>
+                    </div>
+                    <h3>Toll Road Flood Assessment</h3>
+                    <p>Identification of flood-prone points on toll roads and engineering recommendations to improve traffic safety and flow...</p>
+                    <a href="#" class="blog-link">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="blog-card">
+                <div class="blog-image">
+                    <div class="blog-placeholder">
+                        <i class="fas fa-city"></i>
+                    </div>
+                    <span class="blog-category">Drainage System</span>
+                </div>
+                <div class="blog-content">
+                    <div class="blog-meta">
+                        <span><i class="fas fa-calendar"></i> Apr 2026</span>
+                    </div>
+                    <h3>Residential & Urban Drainage Evaluation</h3>
+                    <p>Evaluation of drainage capacity and performance to reduce flooding risk and improve urban water management systems...</p>
+                    <a href="#" class="blog-link">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- CTA / Contact Section -->
+    <section id="kontak" class="contact-section">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <span class="section-tag">Hubungi Kami</span>
+                    <h2>Siap Membantu Anda</h2>
+                    <p>Tim kami siap membantu Anda menghitung dan memberikan solusi yang tepat dan spesifik untuk Anda.</p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="cm-icon whatsapp">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="cm-details">
+                                <span>WhatsApp Business</span>
+                                <a href="https://wa.me/6285738303210?text=Halo%20ZeBeyond%2C%20saya%20ingin%20bertanya%20tentang%20platform%20simulasi%20Anda" target="_blank">+62 812-3456-7890</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="cm-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="cm-details">
+                                <span>Email</span>
+                                <a href="mailto:hello@zebeyond.com">aziztalitha22@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="cm-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="cm-details">
+                                <span>Lokasi</span>
+                                <span>Surabaya, Indonesia</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-header">
+                            <h3>Kirim Pesan via WhatsApp</h3>
+                            <p>Pesan Anda akan langsung terkirim ke WhatsApp Business kami</p>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Nama Lengkap</label>
+                                <input type="text" id="waName" placeholder="Masukkan nama Anda" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Email</label>
+                                <input type="email" id="waEmail" placeholder="email@perusahaan.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Perusahaan</label>
+                            <input type="text" id="waCompany" placeholder="Nama perusahaan Anda">
+                        </div>
+                        <div class="form-group">
+                            <label>Topik</label>
+                            <select id="waTopic">
+                                <option value="Demo Request">Portofolio</option>
+                                <option value="Pricing">Informasi Harga</option>
+                                <option value="Support">Technical Support</option>
+                                <option value="Other">Lainnya</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Pesan</label>
+                            <textarea id="waMessage" rows="4" placeholder="Jelaskan kebutuhan engineering Anda..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-whatsapp-submit">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>Kirim via WhatsApp</span>
+                        </button>
+                        <div class="form-note">
+                            <i class="fas fa-lock"></i>
+                            <span>Pesan terkirim langsung ke WhatsApp, tidak disimpan di server.</span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">
+                            <div class="logo-glow"></div>
+                            <span>Z</span>
+                        </div>
+                        <span class="logo-text">UrbanFlow</span>
+                    </a>
+                    <p>Platform penyedia jasa perhitungan banjir yang terpercaya.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+               
+                <div class="footer-links">
+                    <h4>Perusahaan</h4>
+                    <ul>
+                        <li><a href="#">Tentang Kami</a></li>
+                        <li><a href="#">Karir</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Partner</a></li>
+                        <li><a href="#">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Dokumentasi</a></li>
+                        <li><a href="#">Tutorial</a></li>
+                        <li><a href="#">Case Studies</a></li>
+                        <li><a href="#">Webinar</a></li>
+                        <li><a href="#">Community</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 UrbanFlow. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6285738303210?text=Halo%20ZeBeyond%2C%20saya%20tertarik%20dengan%20platform%20Anda" 
+       target="_blank" 
+       class="whatsapp-float"
+       id="whatsappFloat">
+        <div class="whatsapp-pulse"></div>
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat dengan kami!</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
